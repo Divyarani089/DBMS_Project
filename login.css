@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    background: linear-gradient(to right, #4B0082, #00B4D8);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .login-box {
+    background: #fff;
+    padding: 2rem 3rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #4B0082;
+  }
+  
+  label {
+    margin-top: 1rem;
+    display: block;
+    font-weight: bold;
+  }
+  
+  input, select {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  button {
+    width: 100%;
+    background: #00B4D8;
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    margin-top: 1.5rem;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  .error {
+    color: red;
+    margin-top: 0.5rem;
+    text-align: center;
+  }
+  

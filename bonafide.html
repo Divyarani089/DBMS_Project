@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bonafide Certificate Generator</title>
+  <link rel="stylesheet" href="bonafide.css" />
+</head>
+<body>
+  <header>Bonafide Certificate Generator</header>
+
+  <div class="sidebar">
+    <h3>Bonafide Certificate Status</h3>
+    <ul class="menu">
+      <li onclick="showProfile()">Profile</li>
+      <li onclick="location.href='Home.html'">Home</li>
+      <li onclick="showHistory()">Application History</li>
+      <li onclick="logout()">Logout</li>
+    </ul>
+  </div>
+
+  <div class="container" id="formContainer">
+    <!-- Bonafide Form Section -->
+    <div id="applyContainer">
+      <h2>Apply for Bonafide Certificate</h2>
+      <form id="bonafideForm">
+        <label for="reason">Reason:</label>
+        <select id="reason" name="reason" required>
+          <option value="">--Select Reason--</option>
+          <option value="Scholarship">Scholarship</option>
+          <option value="Visa">Visa</option>
+          <option value="Bank Account">Bank Account</option>
+          <option value="Other">Other</option>
+        </select><br />
+
+        <div id="customReasonDiv" style="display: none; margin-top: 10px;">
+          <label for="customReason">Custom Reason:</label>
+          <input type="text" id="customReason" name="custom_reason" placeholder="Enter your reason" />
+        </div>
+
+        <button type="submit">Apply</button>
+      </form>
+    </div>
+
+    <!-- Profile Section (Initially hidden) -->
+    <div id="profileContainer" style="display: none;"></div>
+    <!-- Application History Section (Initially hidden) -->
+    <div id="historyContainer" style="display: none;"></div>
+  </div>
+
+  <!-- ✅ Properly linked JavaScript -->
+  <script src="bonafide.js" defer></script>
+</body>
+</html>
